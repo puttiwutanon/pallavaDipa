@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "project": "pallavaDipa",
+    "source": "ภาควิชาภาษาตะวันออก คณะโบราณคดี มหาวิทยาลัยศิลปากร (อักษรแบบราชวงศ์ปัลลวะ รุ่นที่ 2)",
+    "languages_supported": ["pali", "sanskrit", "old_mon"]
+  },
+  "consonants": {
+    "ka":  { "thai_char": "ก", "thai_alt": [],    "pronunciation": "กะ",      "varga": "velar",     "has_subscript": true },
+    "kha": { "thai_char": "ข", "thai_alt": [],    "pronunciation": "ขะ",      "varga": "velar",     "has_subscript": true },
+    "ga":  { "thai_char": "ค", "thai_alt": [],    "pronunciation": "คะ",      "varga": "velar",     "has_subscript": true },
+    "gha": { "thai_char": "ฆ", "thai_alt": [],    "pronunciation": "ฆะ",      "varga": "velar",     "has_subscript": false },
+    "ṅa":  { "thai_char": "ง", "thai_alt": [],    "pronunciation": "งะ",      "varga": "velar",     "has_subscript": true },
+
+    "ca":  { "thai_char": "จ", "thai_alt": [],    "pronunciation": "จะ",      "varga": "palatal",   "has_subscript": true },
+    "cha": { "thai_char": "ฉ", "thai_alt": [],    "pronunciation": "ฉะ",      "varga": "palatal",   "has_subscript": true },
+    "ja":  { "thai_char": "ช", "thai_alt": [],    "pronunciation": "ชะ",      "varga": "palatal",   "has_subscript": true },
+    "jha": { "thai_char": "ฌ", "thai_alt": [],    "pronunciation": "ฌะ",      "varga": "palatal",   "has_subscript": false },
+    "ña":  { "thai_char": "ญ", "thai_alt": [],    "pronunciation": "ญะ",      "varga": "palatal",   "has_subscript": true },
+
+    "ṭa":  { "thai_char": "ฏ", "thai_alt": [],    "pronunciation": "ฏะ",      "varga": "retroflex", "has_subscript": true },
+    "ṭha": { "thai_char": "ฐ", "thai_alt": [],    "pronunciation": "ฐะ",      "varga": "retroflex", "has_subscript": true },
+    "ḍa":  { "thai_char": "ฑ", "thai_alt": [],    "pronunciation": "ฑะ",      "varga": "retroflex", "has_subscript": true },
+    "ḍha": { "thai_char": "ฒ", "thai_alt": [],    "pronunciation": "ฒะ",      "varga": "retroflex", "has_subscript": false },
+    "ṇa":  { "thai_char": "ณ", "thai_alt": [],    "pronunciation": "ณะ",      "varga": "retroflex", "has_subscript": true },
+
+    "ta":  { "thai_char": "ต", "thai_alt": [],    "pronunciation": "ตะ",      "varga": "dental",    "has_subscript": true },
+    "tha": { "thai_char": "ถ", "thai_alt": [],    "pronunciation": "ถะ",      "varga": "dental",    "has_subscript": true },
+    "da":  { "thai_char": "ท", "thai_alt": [],    "pronunciation": "ทะ",      "varga": "dental",    "has_subscript": true },
+    "dha": { "thai_char": "ธ", "thai_alt": [],    "pronunciation": "ธะ",      "varga": "dental",    "has_subscript": true },
+    "na":  { "thai_char": "น", "thai_alt": [],    "pronunciation": "นะ",      "varga": "dental",    "has_subscript": true },
+
+    "pa":  { "thai_char": "ป", "thai_alt": ["บ"], "pronunciation": "ปะ / บะ", "varga": "labial",    "has_subscript": true, "note": "Used for both ป (Pali/Skt) and บ (Old Mon/SEA vernacular)" },
+    "pha": { "thai_char": "ผ", "thai_alt": [],    "pronunciation": "ผะ",      "varga": "labial",    "has_subscript": true },
+    "ba":  { "thai_char": "พ", "thai_alt": ["บ"], "pronunciation": "พะ / บะ", "varga": "labial",    "has_subscript": true, "note": "Transliterated as พ in Thai epigraphy, pronounced บ in Pali/Skt" },
+    "bha": { "thai_char": "ภ", "thai_alt": [],    "pronunciation": "ภะ",      "varga": "labial",    "has_subscript": true },
+    "ma":  { "thai_char": "ม", "thai_alt": [],    "pronunciation": "มะ",      "varga": "labial",    "has_subscript": true },
+
+    "ya":  { "thai_char": "ย", "thai_alt": [],    "pronunciation": "ยะ",      "varga": "approximant", "has_subscript": true },
+    "ra":  { "thai_char": "ร", "thai_alt": [],    "pronunciation": "ระ",      "varga": "approximant", "has_subscript": true },
+    "la":  { "thai_char": "ล", "thai_alt": [],    "pronunciation": "ละ",      "varga": "approximant", "has_subscript": true },
+    "va":  { "thai_char": "ว", "thai_alt": [],    "pronunciation": "วะ",      "varga": "approximant", "has_subscript": true },
+
+    "śa":  { "thai_char": "ศ", "thai_alt": [],    "pronunciation": "ศะ",      "varga": "sibilant",  "has_subscript": true, "languages": ["sanskrit"] },
+    "ṣa":  { "thai_char": "ษ", "thai_alt": [],    "pronunciation": "ษะ",      "varga": "sibilant",  "has_subscript": true, "languages": ["sanskrit"] },
+    "sa":  { "thai_char": "ส", "thai_alt": [],    "pronunciation": "สะ",      "varga": "sibilant",  "has_subscript": true },
+    "ha":  { "thai_char": "ห", "thai_alt": [],    "pronunciation": "หะ",      "varga": "aspirate",  "has_subscript": true },
+
+    "ḷa":  { "thai_char": "ฬ", "thai_alt": [],    "pronunciation": "ฬะ",      "varga": "retroflex", "has_subscript": false, "languages": ["pali"] },
+    "'a":  { "thai_char": "อ", "thai_alt": [],    "pronunciation": "อะ",      "varga": "glottal",   "has_subscript": true,  "languages": ["old_mon"], "note": "Consonant carrier / glottal stop in Old Mon" }
+  },
+  "independent_vowels": {
+    "a":  { "thai_char": "อ",   "pronunciation": "อะ" },
+    "ā":  { "thai_char": "อา",  "pronunciation": "อา" },
+    "i":  { "thai_char": "อิ",  "pronunciation": "อิ" },
+    "ī":  { "thai_char": "อี",  "pronunciation": "อี" },
+    "u":  { "thai_char": "อุ",  "pronunciation": "อุ" },
+    "ū":  { "thai_char": "อู",  "pronunciation": "อู" },
+    "ṛ":  { "thai_char": "ฤ",   "pronunciation": "รึ / ริ", "languages": ["sanskrit"] },
+    "ṝ":  { "thai_char": "ฤๅ",  "pronunciation": "รือ",     "languages": ["sanskrit"] },
+    "ḷ":  { "thai_char": "ฦ",   "pronunciation": "ลึ",      "languages": ["sanskrit"] },
+    "ḹ":  { "thai_char": "ฦๅ",  "pronunciation": "ลือ",     "languages": ["sanskrit"] },
+    "e":  { "thai_char": "เอ",  "pronunciation": "เอ" },
+    "ai": { "thai_char": "ไอ",  "pronunciation": "ไอ",      "languages": ["sanskrit", "old_mon"] },
+    "o":  { "thai_char": "โอ",  "pronunciation": "โอ" },
+    "au": { "thai_char": "เอา", "pronunciation": "เอา",     "languages": ["sanskrit", "old_mon"] }
+  },
+  "dependent_vowels": {
+    "a":  { "thai_mark": "",    "position": "inherent", "example_ka": "กะ" },
+    "ā":  { "thai_mark": "า",   "position": "right",    "example_ka": "กา" },
+    "i":  { "thai_mark": "ิ",   "position": "top",      "example_ka": "กิ" },
+    "ī":  { "thai_mark": "ี",   "position": "top",      "example_ka": "กี" },
+    "u":  { "thai_mark": "ุ",   "position": "bottom",   "example_ka": "กุ" },
+    "ū":  { "thai_mark": "ู",   "position": "bottom",   "example_ka": "กู" },
+    "ṛ":  { "thai_mark": "ฤ",   "position": "bottom",   "example_ka": "กฤ", "languages": ["sanskrit"] },
+    "e":  { "thai_mark": "เ",   "position": "left",     "example_ka": "เก" },
+    "ai": { "thai_mark": "ไ",   "position": "left_top", "example_ka": "ไก", "languages": ["sanskrit", "old_mon"] },
+    "o":  { "thai_mark": "โ",   "position": "left_right", "example_ka": "โก" },
+    "au": { "thai_mark": "เ-า", "position": "left_right", "example_ka": "เกา", "languages": ["sanskrit", "old_mon"] }
+  },
+  "modifiers": {
+    "ṃ": { "thai_mark": "ํ",  "name": "นิคหิต (Anusvāra)",   "pronunciation_suffix": "ง / ม" },
+    "ḥ": { "thai_mark": "ะ",  "name": "วิสรรชนีย์ (Visarga)", "pronunciation_suffix": "ะ (เสียงลมท้าย)" },
+    "virama": { "thai_mark": "์", "name": "วิราม / ทัณฑฆาต", "note": "Kills inherent vowel on final consonant" }
+  },
+  "irregular_ligatures": [
+    "ṅā", "jā", "ṇā", "pā", "hā", "yā", "rā",
+    "ti", "tī", "śrī",
+    "ku", "kū", "gu", "bhu", "tu",
+    "kṣa", "kña", "kṛ", "śra"
+  ]
+}
