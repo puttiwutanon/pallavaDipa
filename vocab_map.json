@@ -81,11 +81,5 @@
     "ṃ": { "thai_mark": "ํ",  "name": "นิคหิต (Anusvāra)",   "pronunciation_suffix": "ง / ม" },
     "ḥ": { "thai_mark": "ะ",  "name": "วิสรรชนีย์ (Visarga)", "pronunciation_suffix": "ะ (เสียงลมท้าย)" },
     "virama": { "thai_mark": "์", "name": "วิราม / ทัณฑฆาต", "note": "Kills inherent vowel on final consonant" }
-  },
-  "irregular_ligatures": [
-    "ṅā", "jā", "ṇā", "pā", "hā", "yā", "rā",
-    "ti", "tī", "śrī",
-    "ku", "kū", "gu", "bhu", "tu",
-    "kṣa", "kña", "kṛ", "śra"
-  ]
+  }
 }
