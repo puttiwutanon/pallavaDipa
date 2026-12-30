@@ -1,0 +1,63 @@
+============================================================
+PALLAVADIPA - SIMPLE DEVELOPMENT ROADMAP
+============================================================
+
+PHASE 1: COLLECT BUILDING BLOCKS  <--- [YOU ARE HERE]
+- Finish screenshotting/cropping clean templates (standard.png) into folders:
+  * All 35 bare consonants (พยัญชนะตัวเต็ม)
+  * Independent vowels (สระลอย)
+  * Dependent vowel marks (สระจม) -> vowel mark ONLY for standard.png
+    (split sandwiched vowels like โ- and เ-า into standard_left.png + standard_right.png)
+  * Irregular consonant+vowel combos (like ปา, รา, ติ, ศรี)
+  * Subscript consonants (พยัญชนะตัวเชิง) -> ONLY crop the ones that actually
+    change shape (plus เรผะ on top). Skip identical-looking ones for now.
+- Stop when you have 1-3 clean templates per folder. Do not get stuck aiming for perfection.
+
+PHASE 2: MAKE A TINY "REALITY CHECK" TEST SET
+- Collect 20-50 real horizontal lines from actual stone photos/rubbings
+  (Silpakorn PDF, SAC database db.sac.or.th, museum photos).
+- Manually crop each line yourself (you are the line detector for now).
+- Save them in datasets/lines/images/ and type the exact IAST text into labels.csv.
+- RULE: Never train the AI on these test lines. Keep them locked away to test
+  if your model actually works on real weathered stone.
+
+PHASE 3: MAKE FOLDERS CODE-SAFE (MIGRATION)
+- Run the Python migration script to convert Thai/Unicode folder names into
+  plain lowercase English (ASCII) so Windows/OpenCV will not crash.
+- Generate vocab_map.json so Python always knows which folder = which IAST & Thai letter.
+
+PHASE 4: BUILD THE FAKE STONE GENERATOR (STAGE 0)
+- Write a Python script (Pillow + OpenCV) that grabs your Phase 1 templates
+  and stitches them into full lines of real Pali/Sanskrit/Old Mon text.
+- Add fake stone backgrounds, cracks, shadows, blur, and erosion.
+- Generate 10,000 to 30,000+ fake stone lines with 100% accurate IAST labels.
+
+PHASE 5: TRAIN & PROVE THE LINE READER FIRST (STAGE 2 - TrOCR)
+- Fine-tune a pre-trained TrOCR model locally on your RTX 4060 (never train from scratch).
+- Step 5A: Pre-train TrOCR on your fake stone lines so it learns Pallava shapes & stacks.
+- Step 5B: Fine-tune TrOCR on a separate batch of real cropped stone lines.
+- Step 5C: Test it on your locked-away Phase 2 Reality Check lines.
+- CHECKPOINT: If accuracy is bad here, fix your fake stone generator or add more real
+  lines BEFORE moving on. Do not touch YOLO or the app until TrOCR can read stone.
+
+PHASE 6: TRAIN THE AUTOMATIC LINE FINDER (STAGE 1 - YOLO11n-OBB)
+- Now that you know TrOCR works (and how much top/bottom margin it needs so
+  vowels and subscripts don't get cut off), draw tilted boxes around text lines
+  on full stone photos.
+- Fine-tune YOLO11n-OBB to find and crop tilted lines automatically.
+- Add OpenCV cleanup (straighten tilted lines + boost shadow contrast with CLAHE).
+- Connect Stage 1 -> Stage 2 (Full stone photo -> Auto-cropped lines -> Raw IAST).
+
+PHASE 7: ADD THE BRAIN - WORD SPLITTER & TRANSLATOR (STAGES 3 & 4)
+- Stage 3 (Word Splitter): Fine-tune Qwen2.5-3B-Instruct locally with Soup CLI (QLoRA)
+  to take smashed-together IAST ("yedhammāhetuppabhavā"), detect the language
+  (Pali / Sanskrit / Old Mon), split the words, and patch small eroded gaps.
+- Stage 4A (Thai Reading): Write a pure Python rule script (no AI) using vocab_map.json
+  to turn IAST into Thai script (คำอ่าน) and pronunciation (ออกเสียง).
+- Stage 4B (Translation & Lookup): Match against known museum/SAC inscriptions first
+  for 100% scholarly accuracy, and use Qwen to translate unseen lines into modern Thai.
+
+PHASE 8: BUILD THE FINAL APP
+- Connect Stages 1 -> 2 -> 3 -> 4 into one simple interface (web or phone app):
+  Upload stone photo -> See detected lines -> Get IAST, Thai reading, and translation.
+============================================================
